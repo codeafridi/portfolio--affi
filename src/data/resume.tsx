@@ -3,12 +3,12 @@ import { HomeIcon, NotebookIcon } from "lucide-react";
 
 type WorkItem = {
   company: string;
-  href?: string;
-  badges?: string[];
-  location?: string;
-  title: string;
-  logoUrl?: string;
+  logoUrl: string;
   start: string;
+  title: string;
+  href?: string;
+  badges?: readonly string[];
+  location?: string;
   end?: string;
   description?: string;
 };
