@@ -18,7 +18,20 @@ import Markdown from "react-markdown";
 
 const BLUR_FADE_DELAY = 0.04;
 
+type WorkExperienceItem = {
+  company: string;
+  logoUrl: string;
+  title: string;
+  href?: string;
+  badges?: readonly string[];
+  start: string;
+  end?: string;
+  description?: string;
+};
+
 export default function Page() {
+  const workItems = DATA.work as WorkExperienceItem[];
+
   return (
     <main className="flex flex-col min-h-[100dvh] space-y-10">
       <section id="hero">
@@ -105,7 +118,7 @@ export default function Page() {
           <BlurFade delay={BLUR_FADE_DELAY * 8}>
             <h2 className="text-xl font-bold">Work Experience</h2>
           </BlurFade>
-          {DATA.work.map((work, id) => (
+          {workItems.map((work, id) => (
             <BlurFade
               key={work.company}
               delay={BLUR_FADE_DELAY * 9 + id * 0.05}
