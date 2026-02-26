@@ -2,8 +2,8 @@ import { Icons } from "@/components/icons";
 import { HomeIcon, NotebookIcon } from "lucide-react";
 
 export const DATA = {
-  name: "Aditya Jha",
-  initials: "AJ",
+  name: "Afridi",
+  initials: "AF",
   url: "https://www.adityajhaa.co/",
   location: "New Delhi, India",
   // locationLink: "https://www.google.com/maps/place/sanfrancisco",
@@ -11,7 +11,7 @@ export const DATA = {
 "Web3 Developer - building, learning, and sharing on X.",
   summary:
 "I’m a Web3-focused Full Stack Developer and entrepreneur, currently building scalable SaaS and decentralized applications. With experience across multiple startups, 7+ hackathon wins, and grants, I love turning ideas into products that bridge Web2 and Web3. Beyond coding, I enjoy experimenting, sharing, and contributing to the developer ecosystem."  ,
-avatarUrl: "/pfp.jpeg",
+avatarUrl: "",
   skills: [
     "React",
     "Next.js",
@@ -91,7 +91,8 @@ avatarUrl: "/pfp.jpeg",
     },
   },
 
-  work: [
+  work: [],
+  workArchive: [
     {
         company: "Skate Chain",
         href: "https://www.skatechain.org/", // add company website if available
