@@ -4,13 +4,13 @@ import { HomeIcon, NotebookIcon } from "lucide-react";
 export const DATA = {
   name: "Afridi",
   initials: "AF",
-  url: "https://www.adityajhaa.co/",
+  url: "https://your-portfolio.vercel.app/",
   location: "New Delhi, India",
   // locationLink: "https://www.google.com/maps/place/sanfrancisco",
   description:
-"Web3 Developer - building, learning, and sharing on X.",
+"Full Stack Developer - building, learning, and sharing.",
   summary:
-"I’m a Web3-focused Full Stack Developer and entrepreneur, currently building scalable SaaS and decentralized applications. With experience across multiple startups, 7+ hackathon wins, and grants, I love turning ideas into products that bridge Web2 and Web3. Beyond coding, I enjoy experimenting, sharing, and contributing to the developer ecosystem."  ,
+"I'm Afridi, a Full Stack Developer focused on building useful, scalable products. I enjoy working across frontend and backend, learning fast, and turning ideas into real projects.",
 avatarUrl: "",
   skills: [
     "React",
@@ -57,26 +57,26 @@ avatarUrl: "",
     { href: "/blog", icon: NotebookIcon, label: "Blog" },
   ],
   contact: {
-    email: "2005ajha@gmail.com",
+    email: "your-email@example.com",
     // tel: "+123456789",
     social: {
       GitHub: {
         name: "GitHub",
-        url: "https://github.com/adityajha2005",
+        url: "#",
         icon: Icons.github,
 
         navbar: true,
       },
       LinkedIn: {
         name: "LinkedIn",
-        url: "https://www.linkedin.com/in/aditya-jha-654800280",
+        url: "#",
         icon: Icons.linkedin,
 
         navbar: true,
       },
       X: {
         name: "X",
-        url: "https://x.com/adxtya_jha",
+        url: "#",
         icon: Icons.x,
 
         navbar: true,
