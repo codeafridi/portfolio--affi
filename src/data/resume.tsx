@@ -1,6 +1,18 @@
 import { Icons } from "@/components/icons";
 import { HomeIcon, NotebookIcon } from "lucide-react";
 
+type WorkItem = {
+  company: string;
+  href?: string;
+  badges?: string[];
+  location?: string;
+  title: string;
+  logoUrl?: string;
+  start: string;
+  end?: string;
+  description?: string;
+};
+
 export const DATA = {
   name: "Afridi",
   initials: "AF",
@@ -91,7 +103,7 @@ avatarUrl: "",
     },
   },
 
-  work: [],
+  work: [] as WorkItem[],
   workArchive: [
     {
         company: "Skate Chain",
@@ -168,7 +180,7 @@ avatarUrl: "",
         description:
           "Worked as a Full Stack AI Engineer intern, contributing to AI-driven product development and end-to-end application features, combining backend systems with AI model integration."
       },      
-  ],
+  ] as WorkItem[],
   education: [
     {
       school: "Manipal University Jaipur",
